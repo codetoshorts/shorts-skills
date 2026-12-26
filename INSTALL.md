@@ -2,7 +2,7 @@
 
 ## The normal way
 
-Paste the install box of the [README](README.md) into Claude Code. Or do it by hand: download this folder (**Code > Download ZIP**), unzip it, open a
+Paste the install box of the [README](README.md) into Claude Code. Or do it by hand: download this folder (**Code > Download ZIP**), unzip it (double-click it; on Windows, right-click > Extract All), open a
 terminal inside it and run `python3 install.py` (on Windows, `python install.py`).
 
 It copies the four skills to `.claude/skills` in your home folder and makes one private folder (`~/.cache/shorts-skills`, or
