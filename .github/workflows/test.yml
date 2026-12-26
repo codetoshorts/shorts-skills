@@ -18,7 +18,18 @@ jobs:
           path: my videos/shorts-skills
       - name: install (Blender too)
         run: python install.py
+      - name: this test computer has no graphics card, so put a software one next to Blender (a normal PC does not need this)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download 25.2.5 -R pal1000/mesa-dist-win -p "*release-msvc.7z" -O "$RUNNER_TEMP/mesa.7z" || gh release download -R pal1000/mesa-dist-win -p "*release-msvc.7z" -O "$RUNNER_TEMP/mesa.7z"
+          7z x -y -o"$RUNNER_TEMP/mesa" "$RUNNER_TEMP/mesa.7z" > /dev/null
+          B="$(cygpath "$LOCALAPPDATA")/shorts-skills/blender"
+          cp "$RUNNER_TEMP/mesa/x64/opengl32.dll" "$RUNNER_TEMP/mesa/x64/libgallium_wgl.dll" "$B/"
+          ls "$B" | grep -iE "opengl32|gallium"
       - name: one picture of each style
+        env:
+          GALLIUM_DRIVER: llvmpipe
         run: |
           cd ..; bad=0
           for k in flat-character-3d-world toy-block-figures relief-map night-street; do
@@ -29,7 +40,7 @@ jobs:
               night-street) ;;
               *) python "$T/run.py" draw.py;;
             esac
-            python "$T/blender.py" run scene.py --timeout 420 -- --still renders/still_1.png || true
+            python "$T/blender.py" run scene.py --timeout 420 -- --still renders/still_1.png --scale 0.35 --samples 4 || true
             test -s renders/still_1.png && echo "$k OK" || { echo "$k FAILED"; bad=1; }
             cd ..
           done

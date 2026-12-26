@@ -26,7 +26,7 @@ Open [Claude Code](https://claude.com/claude-code) in an empty folder and paste 
 Install the four free skills from https://github.com/codetoshorts/shorts-skills: clone it into ./shorts-skills (if git is missing, download the ZIP and unzip it there), run python3 shorts-skills/install.py (python shorts-skills/install.py on Windows), help me fix anything it marks as MISSING, and tell me when the skills are ready.
 ```
 
-The download can take a few minutes. All free, except Claude Code: it needs a paid Claude plan or API credits. Works on Mac (Apple chip) and Windows.
+Same thing as in the video, where I download the folder and ask Claude to run the installer: this box does both. The download can take a few minutes. All free, except Claude Code: it needs a paid Claude plan or API credits. Works on Mac (Apple chip) and Windows.
 
 ## Setup and voice
 

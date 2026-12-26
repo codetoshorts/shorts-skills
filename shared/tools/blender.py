@@ -89,6 +89,9 @@ def run(script, args=(), timeout=None, log="blender.log"):
     if code:
         print("\n".join(text[-25:]))
         print(f"FAILED (code {code}). Whole log: {log}")
+        if any(q in line for line in text for q in ("EXCEPTION_ACCESS_VIOLATION", "WGL_ARB", "Unable to initialize a Vulkan", "GPU backend", "Failed to create GPU")):
+            print("Blender could not use the graphics card. Update its driver (NVIDIA, AMD or Intel, from their own site), restart the computer and try again. "
+                  "Remote and virtual computers without a graphics card cannot draw these styles.")
     else:
         print("\n".join(line for line in text if line.startswith(("KIT", "OK", "NOTE", "WARN"))) or "done")
     return code
