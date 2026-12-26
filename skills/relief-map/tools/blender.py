@@ -77,7 +77,7 @@ def run(script, args=(), timeout=None, log="blender.log"):
         sys.exit(f"no script {script}")
     env = dict(os.environ)
     env["PYTHONPATH"] = os.path.dirname(os.path.abspath(__file__)) + os.pathsep + env.get("PYTHONPATH", "")
-    cmd = [p, "-b", "--factory-startup", "--python-use-system-env", "--python-exit-code", "1", "-P", os.path.abspath(script), "--", *args]
+    cmd = [p, "-b", "--factory-startup", "--python-use-system-env", "--python-exit-code", "1", "-P", os.path.abspath(script), "--python-expr", "print('SCRIPT FINISHED', flush=True)", "--", *args]
     os.makedirs(os.path.dirname(os.path.abspath(log)), exist_ok=True)
     with open(log, "w", encoding="utf-8", errors="replace") as f:
         try:
@@ -86,6 +86,8 @@ def run(script, args=(), timeout=None, log="blender.log"):
             print(f"STOPPED: longer than {timeout:.0f} s. Finished frames are kept; run the same command again to go on.")
             return 124
     text = open(log, encoding="utf-8", errors="replace").read().splitlines()
+    if code and "SCRIPT FINISHED" in text:           # everything was saved; some graphics drivers crash only when Blender closes
+        code = 0
     if code:
         print("\n".join(text[-25:]))
         print(f"FAILED (code {code}). Whole log: {log}")

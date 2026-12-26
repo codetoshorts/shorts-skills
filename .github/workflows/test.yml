@@ -40,7 +40,7 @@ jobs:
               night-street) ;;
               *) python "$T/run.py" draw.py;;
             esac
-            python "$T/blender.py" run scene.py --timeout 420 -- --still renders/still_1.png --scale 0.35 --samples 4 || true
+            python "$T/blender.py" run scene.py --timeout 420 -- --still renders/still_1.png --scale 0.35 --samples 4 || bad=1
             test -s renders/still_1.png && echo "$k OK" || { echo "$k FAILED"; bad=1; }
             cd ..
           done
