@@ -1,0 +1,136 @@
+{
+ "mine": {
+  "_help": "Everything about YOUR character, place and signs is in \"mine\". Below it, the measured numbers of the look. Places are meters [x, y]: x goes along the street (it climbs to the right), y goes across it (0 = near curb, 5 = far curb, 8.5 = front of the houses, -1 = near sidewalk, 6 = far sidewalk). facing: 0 = up the street, 90 = across it to the houses, 180 = down the street.",
+  "hero": {
+   "name": "your character",
+   "at": [1.3, -0.05],
+   "facing": 90,
+   "disc": "lime",
+   "skin": "#C08A62",
+   "hair": {"style": "short", "color": "#2E2430"},
+   "hat": {"style": "beanie", "color": "#C9822F", "trim": "#A8641F"},
+   "glasses": null,
+   "top": {"style": "jacket", "color": "#4C8A78", "trim": "#366B5C", "buttons": null},
+   "legs": "#3A3E58",
+   "shoes": {"style": "shoes", "color": "#D9D3C4"},
+   "carry": {"what": "backpack", "color": "#A8505A", "trim": "#7C3640"}
+  },
+  "ghost": {"at": [2.62, -0.62], "facing": 0, "visible": false},
+  "x_on": "ghost",
+  "follower": {"kind": "car", "color": "#575A6C", "at": [-4.2, 1.35], "facing": 0},
+  "others": [],
+  "trails": {
+   "right": {
+    "color": "lime",
+    "points": [
+     [-0.9, -0.62],
+     [0.2, -0.62],
+     [0.95, -0.4],
+     [1.42, 0.15],
+     [1.55, 1.3],
+     [1.55, 3.2],
+     [1.55, 4.8],
+     [1.25, 5.7],
+     [0.4, 6.15],
+     [-0.8, 6.25],
+     [-3.0, 6.25]
+    ]
+   },
+   "wrong": {"color": "orange", "points": [[0.5, -0.62], [1.9, -0.62], [2.75, -0.62]]}
+  },
+  "camera": {"look_at": [3.34, 4.21], "zoom": 1.0},
+  "place": {
+   "crossing": [0.45, 2.65],
+   "houses": [
+    {"x": [-14, 5.25], "wall": "#3B3550", "ground": "shop", "shop": [-4.0, 4.9], "sign": "OPEN", "sign_x": 3.6, "lit": "01000100100101"},
+    {"x": [5.25, 11.3], "wall": "#33464A", "door": 8.7, "low_windows": [6.35], "lit": "0110"},
+    {"x": [11.3, 18.0], "wall": "#4F2A2D", "ground": "closed", "shop": [12.5, 17.1], "awning": ["#2F5550", "#6F695F"], "lit": "00"}
+   ],
+   "things": [
+    {"what": "lamp", "at": [2.72, 5.45]},
+    {"what": "lamp", "at": [-0.9, 5.45], "low": true},
+    {"what": "bench", "at": [6.75, 8.05]},
+    {"what": "mailbox", "at": [4.6, 5.45]},
+    {"what": "hydrant", "at": [1.15, -2.7]},
+    {"what": "parked_car", "at": [13.6, 4.05], "color": "#4E3249"}
+   ],
+   "rooftops": [
+    {
+     "corner": [-210, 1772],
+     "depth": 37,
+     "size": [7.9, 5],
+     "roof": "#39363A",
+     "wall": "#2B2729",
+     "windows": [[3.3, 0.9, 1], [5.9, 0.9, 1], [3.3, 3.5, 1]]
+    },
+    {
+     "corner": [372, 1566],
+     "depth": 28,
+     "size": [9.6, 6],
+     "roof": "#2C3345",
+     "wall": "#1C1F2F",
+     "windows": [[3.2, 0.75, 0], [5.8, 0.75, 1], [0.8, 2.6, 1], [5.8, 4.3, 0], [3.2, 4.9, 1]]
+    },
+    {"corner": [700, 1790], "depth": 17, "size": [9, 3], "roof": "#3A3448", "wall": "#2C2438"}
+   ]
+  }
+ },
+
+ "street_angle": {"value": 34, "unit": "degrees", "from": "starting value", "use": "how steeply the street climbs on screen. With crossing_angle it gives the camera. The number that matters most"},
+ "crossing_angle": {"value": 18, "unit": "degrees", "from": "starting value", "use": "how much the lines that cross the street fall (curb to curb), written without the minus"},
+ "person_height": {"value": 184, "unit": "px", "from": "starting value", "use": "from the soles to the top of the skull, without hat or bun. It also sets the size of everything else"},
+ "lamp_tall": {"value": 2.6, "unit": "ratio", "from": "starting value", "use": "height of the big street lamp divided by the person"},
+ "lamp_low": {"value": 1.2, "unit": "ratio", "from": "starting value", "use": "height of the small one, for lamps with \"low\": true"},
+ "ink_width": {"value": 1.7, "unit": "px", "from": "starting value", "use": "line of the houses and the street"},
+ "ink_person": {"value": 1.9, "unit": "px", "from": "starting value", "use": "outline of the people"},
+ "ink_color": {"value": "#0B0B13", "unit": "color", "from": "starting value", "use": "color of every line"},
+ "dots_spacing": {"value": 6.4, "unit": "px", "from": "starting value", "use": "distance between the dots in the shadows"},
+ "dots_strength": {"value": 0.15, "unit": "0 to 1", "from": "starting value", "use": "how dark those dots are"},
+ "wall_light": {"value": 1.12, "unit": "ratio", "from": "starting value", "use": "light side of a wall divided by its color"},
+ "wall_middle": {"value": 0.84, "unit": "ratio", "from": "starting value", "use": "middle tone"},
+ "wall_dark": {"value": 0.62, "unit": "ratio", "from": "starting value", "use": "dark side"},
+ "person_light": {"value": 1.06, "unit": "ratio", "from": "starting value", "use": "light side of the clothes divided by their color"},
+ "person_middle": {"value": 0.72, "unit": "ratio", "from": "starting value", "use": "middle tone: 0.67 to 0.72 of the light one"},
+ "person_dark": {"value": 0.62, "unit": "ratio", "from": "starting value", "use": "dark side"},
+ "person_shine": {"value": 0.32, "unit": "0 to 1", "from": "starting value", "use": "small hard shine on each piece of the body"},
+ "asphalt": {"value": "#2E2D3E", "unit": "color", "from": "starting value", "use": "as you see it in the picture"},
+ "asphalt_dots": {"value": "#43435E", "unit": "color", "from": "starting value", "use": "dots of the asphalt"},
+ "asphalt_dots_spacing": {"value": 12.5, "unit": "px", "from": "starting value", "use": "distance between them"},
+ "sidewalk": {"value": "#5E5C6C", "unit": "color", "from": "starting value", "use": "as you see it"},
+ "sidewalk_joint": {"value": "#4B4A59", "unit": "color", "from": "starting value", "use": "lines between the slabs"},
+ "curb": {"value": "#8A879B", "unit": "color", "from": "starting value", "use": "edge of the sidewalk"},
+ "ramp": {"value": "#51505F", "unit": "color", "from": "starting value", "use": "lowered curb at the crossing"},
+ "crossing": {"value": "#EBE7DC", "unit": "color", "from": "starting value", "use": "bars of the zebra crossing"},
+ "lit_window": {"value": "#F4ECCA", "unit": "color", "from": "starting value", "use": "shop windows with light"},
+ "lit_window_bottom": {"value": "#F6F1A4", "unit": "color", "from": "starting value", "use": "upper windows with light, below"},
+ "lit_window_top": {"value": "#8D8A68", "unit": "color", "from": "starting value", "use": "upper windows with light, above"},
+ "lamp_glass": {"value": "#FFFEC7", "unit": "color", "from": "starting value", "use": "glass of the street lamps"},
+ "pool_color": {"value": "#D7D986", "unit": "color", "from": "starting value", "use": "pool of light on the ground"},
+ "pool_strength": {"value": 0.14, "unit": "0 to 1", "from": "starting value", "use": "how much it colors the ground. There is no glow around the lamp"},
+ "headlight": {"value": "#FFF3BD", "unit": "color", "from": "starting value", "use": "headlights"},
+ "headlight_glow": {"value": 0.5, "unit": "0 to 1", "from": "starting value", "use": "soft light around a headlight (no cones on the asphalt)"},
+ "tail_light": {"value": "#B3322F", "unit": "color", "from": "starting value", "use": "tail lights"},
+ "disc_width": {"value": 0.325, "unit": "ratio", "from": "starting value", "use": "disc under the feet: its width divided by the person"},
+ "trail_width": {"value": 25, "unit": "px", "from": "starting value", "use": "see-through ribbon of a trail"},
+ "trail_opacity": {"value": 0.42, "unit": "0 to 1", "from": "starting value", "use": "how solid the ribbon is"},
+ "footprint_length": {"value": 45, "unit": "px", "from": "starting value", "use": "one oval footprint"},
+ "x_size": {"value": 226, "unit": "px", "from": "starting value", "use": "width and height of the red X"},
+ "x_stroke": {"value": 14, "unit": "px", "from": "starting value", "use": "thickness of its bars"},
+ "ghost_color": {"value": "#F2452B", "unit": "color", "from": "starting value", "use": "red of the see-through copy"},
+ "ghost_tint": {"value": 0.8, "unit": "0 to 1", "from": "starting value", "use": "how much of its own colors it loses"},
+ "ghost_opacity": {"value": 0.8, "unit": "0 to 1", "from": "starting value", "use": "1 = you cannot see through it"},
+ "sign_lime": {"value": "#D6FF3A", "unit": "color", "from": "starting value", "use": "the right thing: disc, trail, words"},
+ "sign_orange": {"value": "#FF5A2A", "unit": "color", "from": "starting value", "use": "the wrong thing: trail of the mistake, exclamation mark"},
+ "sign_red": {"value": "#FF481C", "unit": "color", "from": "starting value", "use": "the X"},
+ "sign_violet": {"value": "#8F96FF", "unit": "color", "from": "starting value", "use": "a second color for words"},
+ "sign_white": {"value": "#F1EFE9", "unit": "color", "from": "starting value", "use": "normal words"},
+ "text_orange": {"value": "#FA7957", "unit": "color", "from": "starting value", "use": "orange words (softer than the orange on the ground)"},
+ "text_size": {"value": 78, "unit": "px", "from": "starting value", "use": "size of the letters in captions.py; capitals are 0.7 of it"},
+ "text_row_1": {"value": 300, "unit": "px", "from": "starting value", "use": "baseline of the first line"},
+ "text_row_2": {"value": 396, "unit": "px", "from": "starting value", "use": "baseline of the second line"},
+ "veil_color": {"value": "#0B0A13", "unit": "color", "from": "starting value", "use": "the top of the frame gets darker so the text can be read"},
+ "veil_strength": {"value": 0.88, "unit": "0 to 1", "from": "starting value", "use": "how dark at the very top"},
+ "veil_until": {"value": 610, "unit": "px", "from": "starting value", "use": "row where it ends"},
+ "rooftops_from": {"value": 1430, "unit": "px", "from": "starting value", "use": "row where the dark rooftops of the bottom start"},
+ "rooftop_lit": {"value": "#4B3F30", "unit": "color", "from": "starting value", "use": "their windows with light"}
+}

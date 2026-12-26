@@ -1,0 +1,14 @@
+{
+ "fps": 30,
+ "shots": [
+  {"name": "one", "start": 0, "end": 2.5,
+   "camera": {"zoom": [1, 1.08], "look": [540, 950], "slide": [-0.04, 0.04]},
+   "cast": {"hero": {"drawing": "calm", "at": [70, 1231]}},
+   "actions": [
+    {"who": "hero", "do": "move", "to": [540, 1231], "start": 0, "end": 1.2, "ease": "out"},
+    {"who": "hero", "do": "hop", "height": 16, "every": 9, "start": 0, "end": 1.2},
+    {"who": "hero", "do": "hit", "amount": 0.08, "start": 1.2},
+    {"who": "hero", "do": "draw", "drawing": "shock", "start": 1.7},
+    {"who": "hero", "do": "hit", "amount": -0.08, "start": 1.7}]}
+ ]
+}

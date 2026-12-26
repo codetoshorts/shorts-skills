@@ -1,0 +1,82 @@
+{
+ "torso_width":            {"value": 395, "unit": "px of a 1080x1920 frame", "from": "starting value", "use": "torso from side to side in a normal shot: it sets how big he is in the frame"},
+ "head_over_torso":        {"value": 0.61, "unit": "ratio", "from": "starting value", "use": "width of the head divided by the width of the torso, as seen in the picture"},
+ "head_height_over_width": {"value": 1.0, "unit": "ratio", "from": "starting value", "use": "1 = as tall as it is wide"},
+ "head_corner":            {"value": 0.21, "unit": "of the head width", "from": "starting value", "use": "how round the corners of the head are"},
+ "neck_gap":               {"value": 0.0, "unit": "of the torso width", "from": "starting value", "use": "0 = no neck: the chin sits on the torso"},
+ "torso_height_over_width":{"value": 1.03, "unit": "ratio", "from": "starting value", "use": "height of the torso"},
+ "leg_height_over_torso":  {"value": 1.07, "unit": "of the torso width", "from": "starting value", "use": "from the ground to the torso, shoe included"},
+ "leg_width_over_torso":   {"value": 0.46, "unit": "of the torso width", "from": "starting value", "use": "one leg"},
+ "arm_over_torso":         {"value": 0.46, "unit": "of the torso width", "from": "starting value", "use": "width of one sleeve"},
+ "hand_over_torso":        {"value": 0.33, "unit": "of the torso width", "from": "starting value", "use": "width of the plain block hand, no fingers"},
+ "torso_depth":            {"value": 0.51, "unit": "of the torso width", "from": "starting value", "use": "front to back"},
+ "edge_round":             {"value": 0.028, "unit": "of the torso width", "from": "starting value", "use": "rounded edges of the body"},
+ "stripe_height":          {"value": 0.069, "unit": "of the torso width", "from": "starting value", "use": "one stripe of the shirt"},
+
+ "eye_width":              {"value": 0.25, "unit": "of the head width", "from": "starting value", "use": "one eye, line included"},
+ "eye_height":             {"value": 0.205, "unit": "of the head width", "from": "starting value", "use": "one eye, line included"},
+ "eye_distance":           {"value": 0.34, "unit": "of the head width", "from": "starting value", "use": "between the centers of the eyes"},
+ "eye_row":                {"value": 0.44, "unit": "of the head height, from its top", "from": "starting value", "use": "row of the eyes"},
+ "mouth_row":              {"value": 0.735, "unit": "of the head height, from its top", "from": "starting value", "use": "row of the mouth"},
+ "mouth_width":            {"value": 0.40, "unit": "of the head width", "from": "starting value", "use": "a mouth of width 1 in faces.json"},
+ "face_line":              {"value": 0.0195, "unit": "of the head width", "from": "starting value", "use": "thickness of the ink"},
+ "ink_color":              {"value": "#1A1014", "unit": "color", "from": "starting value", "use": "lines of the face"},
+
+ "horizon_row":            {"value": 845, "unit": "px from the top", "from": "starting value", "use": "where the ground meets the sky. The camera is level, so this is also the row of his chin"},
+ "camera_distance":        {"value": 6.6, "unit": "torso widths", "from": "estimate, cannot be measured in one frame", "use": "far = flatter, near = more perspective"},
+ "closeup_head_width":     {"value": 502, "unit": "px", "from": "starting value", "use": "head in a close-up (view 'face')"},
+
+ "sky_top":                {"value": "#84DAFB", "unit": "color", "from": "starting value", "use": "sky at the top of the frame"},
+ "sky_middle":             {"value": "#97E7FE", "unit": "color", "from": "starting value", "use": "halfway down to the horizon"},
+ "sky_low":                {"value": "#CDF2FA", "unit": "color", "from": "starting value", "use": "next to the horizon"},
+ "clouds":                 {"value": 0.8, "unit": "0 to 1", "from": "starting value", "use": "soft white clouds near the horizon, 0 = none"},
+ "sun_elevation":          {"value": 51, "unit": "degrees", "from": "starting value", "use": "90 = noon"},
+ "sun_azimuth":            {"value": 7, "unit": "degrees", "from": "starting value", "use": "0 = light from behind the camera, 90 = from the right"},
+ "sun_strength":           {"value": 2.75, "unit": "Blender sun", "from": "starting value", "use": "the lit side"},
+ "sun_color":              {"value": "#FFF1DF", "unit": "color", "from": "starting value", "use": "warm light"},
+ "sun_softness":           {"value": 3.8, "unit": "degrees", "from": "starting value", "use": "0.5 = hard shadow edge, 5 = soft"},
+ "shade_color":            {"value": "#809BBE", "unit": "color", "from": "starting value", "use": "light inside the shadows: brighter = weaker shadows"},
+
+ "skin_lift":              {"value": 0.12, "unit": "0 to 1", "from": "starting value", "use": "light that the skin gives back, so that faces stay bright and warm"},
+
+ "sign_height":            {"value": 152, "unit": "px", "from": "starting value", "use": "floating number over somebody who stands at depth 1"},
+ "sign_gap":               {"value": 35, "unit": "px", "from": "starting value", "use": "space between the head and the number"},
+ "sign_color":             {"value": "#E1010C", "unit": "color", "from": "starting value", "use": "the red of the floating number"},
+ "sign_edge":              {"value": 3, "unit": "px", "from": "starting value", "use": "thin dark edge of the number"},
+
+ "caption_capital":        {"value": 30, "unit": "px", "from": "starting value", "use": "height of a capital letter"},
+ "caption_edge":           {"value": 4, "unit": "px", "from": "starting value", "use": "black edge"},
+ "caption_row_1":          {"value": 1415, "unit": "px from the top", "from": "starting value", "use": "foot of the first line"},
+ "caption_row_2":          {"value": 1488, "unit": "px from the top", "from": "starting value", "use": "foot of the second line"},
+ "caption_red":            {"value": "#DB040D", "unit": "color", "from": "starting value", "use": "the one red word"},
+
+ "characters": {
+  "hero": {
+   "x": 562, "depth": 1.0, "turn": 5, "size": 1.0,
+   "skin": "#F5A66C", "shirt": "#1F8A4C", "stripes": "#F3EFD9", "trousers": "#2B4A86", "shoes": "#DDE3E9", "shoe_line": "#E8741A",
+   "hat": {"kind": "cap", "color": "#F47B14", "color2": "#D9620A"}, "hair": null, "outfit": null, "holds": null, "face_extras": {},
+   "face": "panic", "head": [-6, 0, 0], "left_arm": "rest", "right_arm": "think", "sign": "3"
+  },
+  "boss": {
+   "x": 138, "depth": 1.86, "turn": 10, "size": 1.0,
+   "skin": "#C98A5C", "shirt": "#7C8494", "stripes": null, "trousers": "#5B6373", "shoes": "#2C2A33", "shoe_line": null,
+   "hat": null, "hair": {"kind": "bald", "color": "#3A2F33"}, "outfit": {"kind": "suit", "tie": "#D9A21B", "lapels": "#5A6172"},
+   "holds": {"kind": "briefcase", "side": "left", "color": "#8A5130"}, "face_extras": {"moustache": "#3A2822", "eye_scale": 0.95, "brow_line": 1.9},
+   "face": "grumpy", "head": [2, 0, 0], "left_arm": "rest", "right_arm": "rest", "sign": "0", "on_head": "#FBFBF7"
+  }
+ },
+ "place": {
+  "kind": "street", "ground": "#DBDEE6", "grass": "#6CE05E", "road": "#8C97A8", "shadows_from_outside": true,
+  "houses": [
+   {"x": -40, "depth": 4.3, "width": 5.05, "height": 4.06, "roof_height": 1.87, "wall": "#F3C9A6", "roof": "#4FA39B", "gable": false},
+   {"x": 850, "depth": 5.0, "width": 5.27, "height": 4.6, "roof_height": 2.0, "wall": "#D98E86", "roof": "#5B6076", "gable": true},
+   {"x": 520, "depth": 14, "width": 8.2, "height": 4.4, "roof_height": 2.5, "wall": "#BFD3E8", "roof": "#8C93AD", "gable": false}
+  ],
+  "props": [
+   {"kind": "lamp_post", "x": 985, "depth": 1.22, "bird": true},
+   {"kind": "bush", "x": 455, "depth": 4.0}, {"kind": "bush", "x": 1010, "depth": 3.4, "size": 1.1},
+   {"kind": "bush", "x": 330, "depth": 6.0, "size": 1.15}, {"kind": "bush", "x": 20, "depth": 3.3}
+  ]
+ },
+ "caption": "YOURS SAYS|[red]THREE[/]"
+}

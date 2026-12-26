@@ -1,0 +1,14 @@
+{
+ "_help": "One line per face. look: pupils [sideways, down], -1 to 1. pupil: size, 1 = normal. lids: 0 open, 1 shut. low: lower lid. brows: [left, right], up = positive. tilt: [left, right], inner end down = angry. mouth: width, bend (+ smile, - sad), zigzag, smirk, open (laugh), round (oh). bags: tired lines. drops: water on the face. squeeze: eyes shut tight. left and right are the ones of the picture.",
+ "neutral": {"mouth": {"width": 0.75, "bend": 0.45}},
+ "puzzled": {"look": [-0.45, -0.65], "lids": 0.1, "brows": [0.9, -0.35], "tilt": [0, 0.4], "mouth": {"width": 0.62, "bend": -0.25, "smirk": 0.3}},
+ "grin":    {"look": [0.15, 0.05], "lids": 0.3, "low": 0.2, "brows": [-0.3, 1.1], "tilt": [0.6, -0.2], "mouth": {"width": 1.08, "bend": 1.1, "smirk": 1.0}},
+ "panic":   {"look": [0, -0.98], "pupil": 0.9, "brows": [0.35, 0.35], "bags": 1, "mouth": {"width": 1.0, "zigzag": 1.0}},
+ "smug":    {"look": [0.55, -0.35], "lids": 0.38, "low": 0.16, "brows": [0.2, 1.05], "mouth": {"width": 0.92, "bend": 1.0, "smirk": 0.45}},
+ "soaked":  {"look": [0, 0.12], "lids": 0.42, "brows": [-0.35, -0.35], "mouth": {"width": 0.7, "bend": -0.12}, "bags": 0.6, "drops": 1},
+ "curious": {"look": [-0.8, -0.1], "brows": [0.6, 0.3], "mouth": {"width": 0.58, "bend": 0.1}},
+ "shock":   {"look": [-0.8, 0], "pupil": 0.75, "brows": [1.0, 1.0], "mouth": {"width": 0.27, "round": 1.0}},
+ "ouch":    {"squeeze": 1, "brows": [-0.7, -0.7], "tilt": [0.9, 0.9], "mouth": {"width": 0.92, "zigzag": 1.2}},
+ "grumpy":  {"look": [0.2, 0.3], "lids": 0.42, "brows": [0, 0.9], "tilt": [-0.2, -0.5], "mouth": {"width": 0.5, "bend": -0.4}},
+ "furious": {"look": [0, 0.05], "lids": 0.42, "brows": [-0.8, -0.8], "tilt": [1.0, 1.0], "mouth": {"width": 0.6, "bend": -0.95}}
+}

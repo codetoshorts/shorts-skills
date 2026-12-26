@@ -1,0 +1,27 @@
+# private notes and tests, never published
+_private/
+# secrets
+.env
+*.env
+*_key.txt
+*secret*
+*.key
+*.pem
+# made while working
+__pycache__/
+*.pyc
+.DS_Store
+renders/
+captions_png/
+measure/
+*.blend
+*.blend1
+*.log
+*.mp4
+*.wav
+*.m4a
+*_old[0-9]*
+# somebody else's frame: use it to measure, never publish it
+reference*.png
+reference*.jpg
+overlay*.png

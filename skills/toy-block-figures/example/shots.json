@@ -1,0 +1,25 @@
+{
+ "fps": 30,
+ "seconds": 3.0,
+ "shots": [
+  {"name": "1 the boss", "start": 0.0, "end": 1.5, "view": "full", "on": "boss", "zoom_to": 1.06},
+  {"name": "2 yours", "start": 1.5, "end": 3.0, "view": "set", "zoom_to": 1.04}
+ ],
+ "actions": [
+  {"do": "sign", "who": "boss", "at": 0.0, "text": "1"},
+  {"do": "sign", "who": "boss", "at": 0.5, "text": "0"},
+  {"do": "drop", "who": "boss", "at": 0.95, "color": "#FBFBF7"},
+  {"do": "face", "who": "boss", "at": 0.95, "to": "ouch"},
+  {"do": "face", "who": "boss", "at": 1.25, "to": "furious"},
+
+  {"do": "sign", "who": "hero", "at": 0.0, "text": null},
+  {"do": "face", "who": "hero", "at": 0.0, "to": "curious"},
+  {"do": "head", "who": "hero", "at": 0.0, "to": [0, 0, -16], "over": 0},
+  {"do": "arm", "who": "hero", "at": 0.0, "side": "right", "to": "rest", "over": 0},
+  {"do": "face", "who": "hero", "at": 1.6, "to": "shock"},
+  {"do": "head", "who": "hero", "at": 1.95, "to": [-6, 0, 0], "over": 0.2},
+  {"do": "arm", "who": "hero", "at": 2.05, "side": "right", "to": "think", "over": 0.25},
+  {"do": "sign", "who": "hero", "at": 2.15, "text": "3"},
+  {"do": "face", "who": "hero", "at": 2.2, "to": "panic"}
+ ]
+}

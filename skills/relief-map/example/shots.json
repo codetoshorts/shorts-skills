@@ -1,0 +1,26 @@
+{
+"fps": 30,
+"still": {"camera": "top", "tint": ["a", "b"], "lines": ["crossing"], "signs": ["name_a", "name_b", "distance"], "drained": 1},
+"shots": [
+ {"id": "1", "start": 0, "end": 2.6, "says": "You're looking at Alaska and mainland Russia.", "camera": ["top", "top"]},
+ {"id": "2", "start": 2.6, "end": 5.2, "says": "Fifty miles apart. Zero bridges. Why?", "camera": ["top", "push"]},
+ {"id": "3", "start": 5.2, "end": 8.4, "says": "Drain the sea: a hundred eighty feet. Not the problem.", "camera": ["push", "drain"], "camera_done": 7.0},
+ {"id": "4", "start": 8.4, "end": 11.8, "says": "The ice is worse. Six-foot slabs would ram every pillar.", "camera": ["drain", "ice"]},
+ {"id": "5", "start": 11.8, "end": 15.0, "says": "And the far shore? No highway for a thousand miles.", "camera": ["far_shore", "top"]}
+],
+"actions": [
+ {"do": "tint", "what": "b", "start": 0.7, "end": 1.0, "gone": 14.5},
+ {"do": "show", "what": "name_b", "start": 0.7, "end": 5.0},
+ {"do": "tint", "what": "a", "start": 1.7, "end": 2.0, "gone": 14.5},
+ {"do": "show", "what": "name_a", "start": 1.7, "end": 5.0},
+ {"do": "grow", "what": "crossing", "start": 2.6, "end": 3.2, "gone": 8.3},
+ {"do": "show", "what": "distance", "start": 3.1, "end": 5.3},
+ {"do": "sea_drains", "start": 5.3, "end": 7.2},
+ {"do": "show", "what": "depth", "start": 6.7, "end": 8.2},
+ {"do": "sea_returns", "start": 8.3, "end": 9.1},
+ {"do": "ice", "start": 8.9, "end": 11.9},
+ {"do": "show", "what": "ice", "start": 9.3, "end": 11.6},
+ {"do": "grow", "what": "far_road", "start": 12.7, "end": 13.4, "gone": 14.5},
+ {"do": "show", "what": "road", "start": 13.2, "end": 14.5}
+]
+}

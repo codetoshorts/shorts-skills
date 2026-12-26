@@ -1,0 +1,19 @@
+{
+"fps": 30,
+"still": {"camera": "top", "tint": ["a", "b"], "lines": ["crossing"], "signs": ["name_a", "name_b", "distance"], "drained": 1},
+"shots": [
+ {"id": "1", "start": 0, "end": 2.0, "says": "the two lands, each one gets its color when it is named", "camera": ["top", "top"]},
+ {"id": "2", "start": 2.0, "end": 3.6, "says": "the distance and the question", "camera": ["top", "push"]},
+ {"id": "3", "start": 3.6, "end": 6.6, "says": "the sea drains and shows the answer", "camera": ["push", "drain"], "camera_done": 5.6}
+],
+"actions": [
+ {"do": "tint", "what": "a", "start": 0.5, "end": 0.8},
+ {"do": "show", "what": "name_a", "start": 0.5, "end": 3.5},
+ {"do": "tint", "what": "b", "start": 1.2, "end": 1.5},
+ {"do": "show", "what": "name_b", "start": 1.2, "end": 3.5},
+ {"do": "grow", "what": "crossing", "start": 2.0, "end": 2.6},
+ {"do": "show", "what": "distance", "start": 2.5, "end": 3.8},
+ {"do": "sea_drains", "start": 3.7, "end": 5.6},
+ {"do": "show", "what": "depth", "start": 5.5}
+]
+}

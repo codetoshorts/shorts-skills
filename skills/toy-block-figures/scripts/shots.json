@@ -1,0 +1,12 @@
+{
+ "fps": 30,
+ "seconds": 2.0,
+ "shots": [
+  {"name": "1", "start": 0.0, "end": 2.0, "view": "full", "on": "hero", "zoom_to": 1.05}
+ ],
+ "actions": [
+  {"do": "face", "who": "hero", "at": 0.8, "to": "puzzled"},
+  {"do": "head", "who": "hero", "at": 0.8, "to": [-4, 0, 14], "over": 0.2},
+  {"do": "arm", "who": "hero", "at": 1.1, "side": "right", "to": "think", "over": 0.25}
+ ]
+}

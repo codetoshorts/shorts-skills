@@ -1,0 +1,102 @@
+{
+ "figure_height": {"value": 629, "unit": "px", "from": "starting value", "use": "from the sole to the top of the hat, for a character with size 1"},
+ "feet": {"value": 1231, "unit": "px, row of the frame", "from": "starting value", "use": "where the soles of the main character are; its size is exact at this row"},
+ "chin": {"value": 413, "unit": "px above the sole", "from": "starting value", "use": "lower end of the colored part of the head"},
+ "head_width": {"value": 196, "unit": "px", "from": "starting value", "use": "colored part of the head, without the dark line"},
+ "head_height": {"value": 188, "unit": "px", "from": "starting value", "use": "colored part of the head, including what the hat hides"},
+ "head_outline": {"value": null, "unit": "file", "from": "starting value", "use": "traced points of the head: measure/head_points.json after measuring; null = a plain rounded head"},
+ "hat_brim": {"value": 558, "unit": "px above the sole", "from": "starting value", "use": "height of the brim: the hat sits between here and figure_height"},
+ "body_low": {"value": 233, "unit": "px above the sole", "from": "starting value", "use": "lower end of the colored part of the body"},
+ "body_height": {"value": 196, "unit": "px", "from": "starting value", "use": "colored part of the body; its top is behind the head"},
+ "body_width_top": {"value": 118, "unit": "px", "from": "starting value", "use": "width of the colored body at 40% of its height"},
+ "body_width_bottom": {"value": 118, "unit": "px", "from": "starting value", "use": "width of the colored body at 70% of its height"},
+ "limb_width": {"value": 11, "unit": "px", "from": "starting value", "use": "arms and legs are one dark stroke of this thickness"},
+ "leg_gap": {"value": 42, "unit": "px", "from": "starting value", "use": "distance between the legs half way down"},
+ "hand_width": {"value": 25, "unit": "px", "from": "starting value", "use": "the hand is a dark ball"},
+ "foot_width": {"value": 45, "unit": "px", "from": "starting value", "use": "length of the shoe"},
+ "line_width": {"value": 8.5, "unit": "px", "from": "starting value", "use": "outline of small parts"},
+ "line_left": {"value": 4, "unit": "px", "from": "starting value", "use": "outline of head, body and hat on the light side"},
+ "line_right": {"value": 13, "unit": "px", "from": "starting value", "use": "the same on the shadow side"},
+ "line_top": {"value": 5, "unit": "px", "from": "starting value", "use": "the same on top"},
+ "line_bottom": {"value": 8, "unit": "px", "from": "starting value", "use": "the same below"},
+ "line_color": {"value": "#2C1F29", "unit": "color", "from": "starting value", "use": "the ink: nearly black, never pure black"},
+ "skin": {"value": "#FFFDF9", "unit": "color", "from": "starting value", "use": "head"},
+ "skin_shade": {"value": "#CDBFE6", "unit": "color", "from": "starting value", "use": "soft shadow on one side of the head"},
+ "horizon": {"value": 650, "unit": "px, row of the frame", "from": "starting value", "use": "where the ground ends"},
+ "camera_height": {"value": 1.53, "unit": "meters", "from": "starting value", "use": "eye height of the camera: lower = the ground looks flatter and the front grass taller"},
+ "camera_focal": {"value": 1500, "unit": "px", "from": "starting value", "use": "lens; 1500 is about a phone at 1x. Bigger = narrower"},
+ "sun_elevation": {"value": 30, "unit": "degrees", "from": "chosen for the snow", "use": "height of the sun: low = long shadows"},
+ "sun_azimuth": {"value": 205, "unit": "degrees", "from": "chosen for the snow", "use": "180 = the sun is right behind the scene and shadows come to the camera; less than 180 = they also go to the left"},
+ "ambient": {"value": 0.5, "unit": "0..1", "from": "chosen for the snow", "use": "light inside the shadows: 0 = black shadows, 1 = none"},
+ "ambient_color": {"value": "#BFD9FF", "unit": "color", "from": "chosen for the snow", "use": "color of that light: bluer = bluer shadows, for example on snow"},
+ "shadow_tint": {"value": "#5E7391", "unit": "color", "from": "chosen for the snow", "use": "soft contact shadow under feet and wheels"},
+ "sky_rows": {"value": [[-300, "#5F87B8"], [0, "#7FA6CF"], [300, "#A9C6DF"], [560, "#E9DCCB"], [650, "#F6D9B8"]], "unit": "row, color", "from": "chosen for the snow", "use": "color of the clear sky at some rows of the frame, from top to horizon"},
+ "cloud_light": {"value": "#FFF3E4", "unit": "color", "from": "chosen for the snow", "use": "top of the clouds"},
+ "cloud_shadow": {"value": "#C3B3C2", "unit": "color", "from": "chosen for the snow", "use": "belly of the clouds"},
+ "far_line": {"value": "#8FA3B5", "unit": "color", "from": "chosen for the snow", "use": "hazy dark line on the horizon"},
+ "ground_rows": {"value": [[655, "#C9D3DE"], [700, "#D3DCE6"], [800, "#DCE5EE"], [1000, "#E6EDF4"], [1300, "#F1F5F9"], [1920, "#DDE6F0"]], "unit": "row, color", "from": "chosen for the snow", "use": "color of the ground in full sun at some rows of the frame, from the horizon to the bottom"},
+ "lawn": {"value": "#B9C9D8", "unit": "color", "from": "chosen for the snow", "use": "short grass around the feet; also the background of cards/sheet.png"},
+ "lawn_from": {"value": 1088, "unit": "px, row of the frame", "from": "starting value", "use": "the tall grass of the back ends here and the short grass starts"},
+ "front_grass_top": {"value": 1400, "unit": "px, row of the frame", "from": "starting value", "use": "the big blurry-dark grass of the front starts to appear here"},
+ "blade_base": {"value": "#34552A", "unit": "color", "from": "starting value", "use": "front grass, base"},
+ "blade_middle": {"value": "#4A8030", "unit": "color", "from": "starting value", "use": "front grass, middle"},
+ "blade_tip": {"value": "#76B044", "unit": "color", "from": "starting value", "use": "front grass, tip"},
+ "edge_middle": {"value": "#86C44C", "unit": "color", "from": "starting value", "use": "sunlit tufts on the edge of the tall grass"},
+ "edge_tip": {"value": "#C2FA6A", "unit": "color", "from": "starting value", "use": "tips of those tufts: the brightest green of the picture"},
+ "caption_size": {"value": 73, "unit": "px", "from": "starting value", "use": "size of the letters. New size = this x reference height / my height (measure.py text)"},
+ "caption_baseline": {"value": 1376, "unit": "px, row of the frame", "from": "starting value", "use": "line on which the words stand: the middle is at about 70% of the frame"},
+ "caption_edge": {"value": 6, "unit": "px", "from": "starting value", "use": "black edge around the letters"},
+ "mine": {"cast": {"hero": {"draw": "person", "hat": "cap", "hat_color": "#F2B632", "hat_shade": "#B9781B", "hair": "#3A2A33", "look": 1, "top": "shirt", "top_color": "#3FA7A0", "top_shade": "#1F6670", "bottom_color": "#33344F", "shoes": "boots", "shoe_color": "#F4513F", "holds": null, "drawings": {"calm": {"pose": "stand", "face": "calm"}, "shock": {"pose": "arms_up", "face": "shock"}}}}, "still": {"hero": {"drawing": "calm", "at": [540, 1231]}}, "place": {"grass": 1.0, "front_grass": 1.0, "flowers": 1.0, "flower_color": "#ECD640", "patch": null, "things": [{"kind": "fence", "from": [-20, 945], "vanish": 300}], "unseen_posts": [[395, 1085, 0.085], [262, 1085, 0.075], [95, 1092, 0.07]], "cast_shadow": "contact", "wind": 1.0, "cloud_seed": 21, "cloud_drift": 5, "clouds": [[700, 385, 650, 430, 1.0], [-10, 105, 310, 230, 0.95], [165, 500, 215, 58, 0.6], [1040, 505, 210, 80, 0.6]]}},
+ "mine": {
+  "cast": {
+   "baker": {
+    "draw": "person",
+    "hat": "chef",
+    "hat_color": "#5CBF7A",
+    "hat_shade": "#2F7F55",
+    "hair": "#2F2A3A",
+    "top": "apron",
+    "top_color": "#F2B632",
+    "top_shade": "#B9781B",
+    "detail": "#FFFFFF",
+    "bottom_color": "#6A4C93",
+    "shoes": "shoes",
+    "shoe_color": "#E8428F",
+    "holds": "bread",
+    "drawings": {"calm": {"pose": "stand", "face": "happy"}, "walk_a": {"pose": "walk_a", "face": "puzzled"}, "walk_b": {"pose": "walk_b", "face": "puzzled"}, "sit": {"pose": "sit", "face": "shock"}}
+   },
+   "guard": {
+    "draw": "person",
+    "hat": "beanie",
+    "hat_color": "#D6455D",
+    "hat_shade": "#8E2440",
+    "top": "coat",
+    "top_color": "#3C5A99",
+    "top_shade": "#243766",
+    "holds": "lantern",
+    "drawings": {"calm": {"pose": "stand", "face": "calm"}}
+   }
+  },
+  "still": {
+   "baker": {
+    "drawing": "calm",
+    "at": [430, 1231]
+   },
+   "guard": {
+    "drawing": "calm",
+    "at": [840, 960],
+    "flip": true
+   }
+  },
+  "place": {
+   "grass": 0,
+   "front_grass": 0,
+   "flowers": 0,
+   "cast_shadow": "long",
+   "cloud_seed": 5,
+   "cloud_drift": 5,
+   "clouds": [[250, 330, 420, 240, 0.8], [980, 180, 300, 150, 0.6]],
+   "things": [{"kind": "house", "at": [215, 760], "size": 4, "color": "#B4523C", "roof": "#F4F8FC"}, {"kind": "pine", "at": [640, 770], "size": 6, "top": "#F1F5F9"}, {"kind": "pine", "at": [900, 800], "size": 5, "top": "#F1F5F9"}, {"kind": "pine", "at": [1020, 850], "size": 4.4, "top": "#F1F5F9"}, {"kind": "rock", "at": [960, 1150], "size": 0.3}]
+  }
+ }
+}
