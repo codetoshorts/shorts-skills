@@ -12,7 +12,7 @@ Not installed yet? [Start here](README.md#start-in-2-steps).
 
 ## Voice first
 
-For all four styles. Record your script with your phone, save it in your folder as `voice.m4a`, and paste this. Every shot and caption will follow your voice. (PV)
+This makes the pictures and captions move in time with your voice. Record what is said in the Short with your phone, save it in your folder as `voice.m4a`, and paste this. It works for all four styles. **No voice in your Short? Skip it.** (In the video: PV)
 
 ```text
 voice.m4a is my recorded script. Claude Code can't listen to audio by
