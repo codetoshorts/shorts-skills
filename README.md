@@ -1,24 +1,26 @@
-# Four free Claude Code skills for vertical animated Shorts
-
-Four skills for [Claude Code](https://claude.com/claude-code), one for each drawing style. You describe a picture in plain words; Claude writes the scene
-as code, free Blender renders it on your own computer, and Claude looks at the result and corrects it.
+# 4 free skills to make animated Shorts with Claude Code
 
 ## Start in 2 steps
 
-**1. Install.** Open [Claude Code](https://claude.com/claude-code) in an empty folder and paste this. It installs the four skills, and Blender too:
+**1. Install.** Open [Claude Code](https://claude.com/claude-code) in an empty folder and paste this. It installs everything, Blender too:
 
 ```text
 Install the four free skills from https://github.com/codetoshorts/shorts-skills: clone it into ./shorts-skills (if git is missing, download the ZIP and unzip it there), run python3 shorts-skills/install.py (python shorts-skills/install.py on Windows), help me fix anything it marks as MISSING, and tell me when the skills are ready.
 ```
 
-**2. Make your Short.** Open **[PROMPTS.md](PROMPTS.md)**, choose a style, and copy the prompts one by one. Claude does the rest.
+**2. Make your Short.** Open **[the prompts from the video](PROMPTS.md)**, choose a style, and copy them one by one.
 
-All of it is free, except Claude Code: it needs a paid Claude plan or API credits. Works on Mac (Apple chip) and Windows. Your computer draws every
-picture, so a finished Short can take hours.
+Everything is free except Claude Code: it needs a paid Claude plan or API credits. Works on Mac (Apple chip) and Windows. A finished Short can take hours.
 
-If a skill does not appear when you type `/`, close Claude Code and open it again in the same folder. More: [INSTALL.md](INSTALL.md).
+<details>
+<summary><b>I can't see the skill</b></summary>
 
-## The four styles
+Close Claude Code, open it again in the same folder and type `/`. More: [INSTALL.md](INSTALL.md).
+
+</details>
+
+<details>
+<summary><b>The four styles</b></summary>
 
 | Skill | The look | Type this |
 |---|---|---|
@@ -31,7 +33,10 @@ They share one method: **measure, draw, lay it over, fix.** Claude measures one 
 with those numbers, puts both pictures on top of each other and fixes one number at a time. The story works the same way: you take the order of the
 beats and write your own sentences, characters and jokes.
 
-## What these skills do not do
+</details>
+
+<details>
+<summary><b>What these skills do not do</b></summary>
 
 - They do not promise views, monetization or income. Nobody can.
 - They do not copy a Short. A reference is for measuring sizes, light and colors: bring your own characters, places, sentences and ending. Do not publish
@@ -39,7 +44,10 @@ beats and write your own sentences, characters and jokes.
 - No voices, music or sounds are included. Use your own, or files whose license lets you.
 - No real toy brand, game or known character: the toy figures are plain blocks of our own.
 
-## What is inside
+</details>
+
+<details>
+<summary><b>What is inside</b></summary>
 
 ```
 PROMPTS.md            every prompt from the video, to copy and paste
@@ -51,5 +59,7 @@ skills/NAME/          one complete skill: it works alone, without the other thre
   tools/              the shared tools: find Blender, measure, overlay, captions, join with the voice
 shared/, dev/         only for people who change the code
 ```
+
+</details>
 
 License: MIT ([LICENSE](LICENSE)). Fonts and data keep their own licenses: [THIRD_PARTY.md](THIRD_PARTY.md).
