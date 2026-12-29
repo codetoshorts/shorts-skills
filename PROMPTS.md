@@ -12,7 +12,11 @@ Not installed yet? [Start here](README.md#start-in-2-steps).
 
 ## Voice first
 
-This makes the pictures and captions move in time with your voice. Record what is said in the Short with your phone, save it in your folder as `voice.m4a`, and paste this. It works for all four styles. **No voice in your Short? Skip it.** (In the video: PV)
+This makes the pictures and captions move in time with your voice. It works for all four styles. **No voice in your Short? Skip it.** (In the video: PV)
+
+1. Read the text of your Short out loud and record yourself with your phone's voice recorder. An AI voice works too.
+2. Move that audio to your computer and put it in the folder you have open in Claude Code.
+3. Paste this. If your file is not called `voice.m4a`, change the name in the prompt:
 
 ```text
 voice.m4a is my recorded script. Claude Code can't listen to audio by
