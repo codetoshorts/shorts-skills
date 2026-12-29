@@ -14,9 +14,7 @@ Not installed yet? [Start here](README.md#start-in-2-steps).
 
 This makes the pictures and captions move in time with the voice. It works for all four styles. **No voice in your Short? Skip it.** (In the video: PV)
 
-1. Get the audio with the text of your Short. There are two ways:
-   - **With ElevenLabs:** paste the text, choose a voice and download the audio.
-   - **With your own voice:** read it out loud and record yourself with your phone.
+1. Go to [ElevenLabs](https://elevenlabs.io), paste the text of your Short, choose a voice and download the audio.
 2. Put that audio in the folder you have open in Claude Code.
 3. Paste this. If your file is not called `voice.m4a`, change the name in the prompt:
 
