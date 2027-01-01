@@ -12,7 +12,7 @@ Five steps. Copy each prompt with the button in its corner.
 
    <a href="https://github.com/codetoshorts/shorts-skills/raw/download-3d-world/shorts-3d-world.zip"><img src="img/zip.png" width="420" alt="Download shorts-3d-world.zip"></a>
 
-   **Does it unzip on its own?** That only happens on a Mac with Safari. Here's the fix:
+   **Only if you download it with Safari, on a Mac.** Using Chrome or another browser? Skip this. Safari may unzip the file on its own, and here's the fix:
 
    1. Open Safari. At the top left, next to the Apple logo, click **Safari › Settings…**
    2. Go to the first tab, **General**.
