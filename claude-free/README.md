@@ -12,7 +12,13 @@ Five steps. Copy each prompt with the button in its corner.
 
    <a href="https://github.com/codetoshorts/shorts-skills/raw/download-3d-world/shorts-3d-world.zip"><img src="img/zip.png" width="420" alt="Download shorts-3d-world.zip"></a>
 
-   Is your Mac unzipping it on its own? In **Safari › Settings › General**, uncheck **Open “safe” files after downloading**. Then download it again.
+   **Does it unzip on its own?** That only happens on a Mac with Safari. Here's the fix:
+
+   1. Open Safari. At the top left, next to the Apple logo, click **Safari › Settings…**
+   2. Go to the first tab, **General**.
+   3. At the very bottom, uncheck **Open “safe” files after downloading**.
+   4. Download the file again. Give Claude the one that ends in **.zip**, not the folder.
+
 2. On a computer, go to [claude.ai](https://claude.ai) and make a free account.
 3. Click your name, bottom left. **Settings › Capabilities**. Make sure **Code execution and file creation** is on (on some accounts, **Create and edit files**).
 4. Start a new chat, drag in the file, and let it finish uploading.
